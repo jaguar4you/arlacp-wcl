@@ -1,0 +1,15 @@
+# Core (CPU) -- required
+numpy>=1.26
+scipy>=1.11
+networkx>=3.2
+pandas>=2.1
+matplotlib>=3.8
+tqdm>=4.66
+
+# Learning components (optional but needed for AP-DQN / GNN-RA baselines)
+# RTX 5090 is Blackwell (sm_120) and REQUIRES a CUDA 12.8+ build:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+# torch>=2.7
+
+# Reference verification
+requests>=2.31

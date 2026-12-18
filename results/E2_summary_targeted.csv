@@ -1,0 +1,8 @@
+strategy,ratio_mean,ratio_max,total_ratio,bound,migrations,mig_bound,ratio_within_bound
+AR-LACP(e=0.05),1.0064,1.0107,1.0067,1.05,14.9,138.4,True
+AR-LACP(e=0.15),1.0163,1.0318,1.0164,1.15,5.9,50.0,True
+AR-LACP(e=0.3),1.0265,1.0551,1.0266,1.3,3.2333,27.3333,True
+AR-LACP(e=0.5),1.0547,1.2502,1.0547,1.5,2.4,18.6667,True
+Eager,1.0,1.0,1.0012,1.0,55.4,,True
+Static,1.3139,1.7945,,inf,0.0,,True
+Static-RCP,1.247,1.6088,,inf,0.0,,True
