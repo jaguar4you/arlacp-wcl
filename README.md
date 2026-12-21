@@ -2,7 +2,7 @@
 
 Simulator, configurations and per-seed outputs for
 
-> J. Cho, "Online Controller Relocation for Tactical Networks Under Targeted Jamming,"
+> J. Cho, "Online SDN Controller Relocation for Tactical Networks Under Targeted Jamming,"
 > *IEEE Wireless Communications Letters* (under review).
 
 Every number in the letter is produced by one of the five scripts below and is
