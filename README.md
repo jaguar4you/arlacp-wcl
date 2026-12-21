@@ -2,9 +2,8 @@
 
 Simulator, configurations and per-seed outputs for
 
-> J. Cho, "When Optimal Controller Placement Is Self-Defeating: Online
-> Relocation for Jammed Tactical Networks," *IEEE Wireless Communications
-> Letters* (under review).
+> J. Cho, "Online Controller Relocation for Tactical Networks Under Targeted Jamming,"
+> *IEEE Wireless Communications Letters* (under review).
 
 Every number in the letter is produced by one of the five scripts below and is
 also included as a committed CSV under `results/`, so the tables can be checked

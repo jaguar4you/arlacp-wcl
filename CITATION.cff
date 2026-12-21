@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "AR-LACP: Online Controller Relocation for Jammed Tactical Networks"
+title: "AR-LACP: Online Controller Relocation for Tactical Networks Under Targeted Jamming"
 abstract: >-
   Simulator, configurations and per-seed outputs reproducing every number in
-  the IEEE Wireless Communications Letters submission on the
-  placement-vulnerability inversion and the AR-LACP lazy relocation policy.
+  the IEEE Wireless Communications Letters submission "Online Controller
+  Relocation for Tactical Networks Under Targeted Jamming".
 authors:
   - family-names: Cho
     given-names: Jaekyu
