@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "AR-LACP: Online SDN Controller Relocation for Tactical Networks Under Targeted Jamming"
+title: "AR-LACP: Online SDN Controller Relocation for Jammed Tactical Networks Under Targeted Attrition"
 abstract: >-
   Simulator, configurations and per-seed outputs reproducing every number in
   the IEEE Wireless Communications Letters submission "Online Controller
